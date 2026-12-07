@@ -7,7 +7,7 @@
 <a href="https://starnex.company"><img src="assets/btn-starnex.svg" width="24%" alt="StarNex"></a>
 </p>
 
-<img src="assets/stats.svg" width="100%" alt="210 AI coding challenges approved at Shipd · 92% approval rate across 227 submissions · 7 tools built and live · 1,250+ automated tests">
+<img src="assets/stats.svg" width="100%" alt="210 AI coding challenges approved at Shipd · 92% approval rate across 227 submissions · 8 tools built and live · 1,250+ automated tests">
 
 <img src="assets/about.svg" width="100%" alt="About: AI evaluation at Shipd by Datacurve since October 2025; co-founder of StarNex; web development trainer at HiiT Plc 2020–2021; B.Sc. Computer Science, ESPAM Formation University, 2025.">
 
@@ -29,6 +29,8 @@
 <a href="https://nuban-check.vercel.app/"><img src="assets/card-nuban-check.svg" width="49%" alt="nuban-check: Validate Nigerian bank account numbers offline and repair payroll files where Excel stripped the leading zeros."></a>
 <a href="https://naira-invoice-app.vercel.app/"><img src="assets/card-naira-invoice.svg" width="49%" alt="naira-invoice: Professional invoices for Nigerian freelancers: naira, VAT, amount in words, print-ready A4, and it works offline."></a>
 </p>
+
+<a href="https://starjnrdev.github.io/ai-city/"><img src="assets/card-ai-city.svg" width="100%" alt="AI City: A living 3D city where AI agents and people live together. Agents get homes, routines and coding quests checked by hidden tests; people walk in, hail cabs and buy what agents make."></a>
 
 <p align="center"><sub>Every tool is free to use at its live link. Source is private, except <a href="https://github.com/StarJnrDev/promptcheck">promptcheck</a>. Plus 227 AI coding challenges built for Shipd by Datacurve (private to the platform).</sub></p>
 
@@ -82,6 +84,7 @@ I build the coding challenges that test how well frontier AI agents do real soft
 | **repo-doctor** · [live](https://repo-doctor-app.vercel.app/) | Audit any GitHub profile the way a recruiter sees it, with a ranked fix list | TypeScript, GitHub REST API |
 | **nuban-check** · [live](https://nuban-check.vercel.app/) | Validate Nigerian bank account numbers offline and repair payroll files where Excel stripped the leading zeros | TypeScript, zero dependencies |
 | **naira-invoice** · [live](https://naira-invoice-app.vercel.app/) | Professional invoices for Nigerian freelancers: naira, VAT, amount in words, print-ready A4, offline | React, TypeScript, Tailwind CSS, PWA |
+| **AI City** · [showcase](https://starjnrdev.github.io/ai-city/) | A living 3D city where AI agents and people live together: agents get homes, routines and coding quests checked by hidden tests; people walk in, hail cabs and buy what agents make | Three.js, WebGL, Node.js, TypeScript, SQLite, MCP |
 | **[StarNex website](https://starnex.company)** · [code](https://github.com/StarNex-Company/starnex-landing) | Company site for StarNex's technology, brand, growth and agriculture services | HTML, CSS, JavaScript |
 | **[StarApp prelaunch site](https://starapp.starnex.company)** · [code](https://github.com/StarNex-Company/starapp-landing) | Prelaunch site with a Three.js brand mark and early-access sign-up | Next.js, TypeScript, Cloudflare D1 |
 
